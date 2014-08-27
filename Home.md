@@ -1,1 +1,3 @@
-Welcome to the hook-platform wiki!
+Table of contents:
+
+- [View helpers](View-helpers)
