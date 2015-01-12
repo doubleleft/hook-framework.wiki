@@ -1,3 +1,54 @@
+Table of contents
+
+- [Controllers](#Controllers)
+- [Routing](#Routing)
+- [Views](#Views)
+
+Controllers
+---
+
+Example of how to define and map a Controller.
+
+**config/routes.php**
+
+```php
+Hook\Http\Router::mount('/', 'MyController');
+```
+
+**app/controllers/my_controller.php**
+
+```php
+class MyController {
+
+    public static function mounted($path) {
+        // Controller successfully mounted at $path
+    }
+
+    // GET /path
+    function getIndex() {
+        $this->render('index');
+    }
+
+    // POST /path/create
+    function postCreate() {
+        // create
+        Router::redirect('/');
+    }
+
+    // PUT /path/update
+    function putUpdate() {
+        // update
+        Router::redirect('/');
+    }
+
+    // DELETE /path
+    function deleteIndex() {
+        // delete
+        Router::redirect('/');
+    }
+}
+```
+
 Routing
 ---
 
@@ -22,7 +73,7 @@ Router::put('/', 'HomeController:update');
 Router::delete('/', 'HomeController:destroy');
 ```
 
-View template engine
+Views
 ---
 
 hook-framework support both [Handlebars](http://handlebarsjs.com/) and [Mustache](http://mustache.github.io/) syntax on its template engine. (thanks to [zordius/lightncandy](https://github.com/zordius/lightncandy))
