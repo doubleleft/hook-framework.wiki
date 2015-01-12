@@ -28,7 +28,7 @@ class MyController {
 
     // PUT /path/update
     function putUpdate() {
-        // create
+        // update
         Router::redirect('/');
     }
 
